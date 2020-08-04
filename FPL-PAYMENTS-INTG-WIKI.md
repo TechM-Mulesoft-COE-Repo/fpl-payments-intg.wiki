@@ -5,8 +5,8 @@ Flows:
 1) Gulf-customer-files-process-flow.
 2) FPL-customer-files-process-flow.
 
-1) Gulf-customer-files-process-flow:
-                              The Gulf customer flow will get the csv file from source folder and convert into json standard format and store files into destination folder filename with time stamp.
+### 1) Gulf-customer-files-process-flow:
+The Gulf customer flow will get the csv file from source folder and convert into json standard format and store files into destination folder filename with time stamp.
 
-2) FPL-customer-files-process-flow:
-                              The FPL customer flow will get the XML file from source folder and convert to json standard format and store files into destination folder filename with time stamp.
+### 2) FPL-customer-files-process-flow:
+The FPL customer flow will get the XML file from source folder and convert to json standard format and store files into destination folder filename with time stamp.
